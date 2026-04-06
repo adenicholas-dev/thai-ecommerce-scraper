@@ -1,0 +1,20 @@
+# Environment variables
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.idea/
+.vscode/
+
+# Output files
+*.csv
+*.json
+*.log
+
+# Virtual environment
+venv/
+env/
